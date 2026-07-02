@@ -1,0 +1,8 @@
+[
+  { "name": "🍞 아랫빵", "supplier": "베를린 바게트", "price": 500, "kcal": 120, "role": "bottomBun" },
+  { "name": "🥩 패티", "supplier": "밥스 버거스", "price": 3000, "kcal": 250, "role": "patty" },
+  { "name": "🧀 치즈", "supplier": "누가내 치즈", "price": 800, "kcal": 90, "role": "cheese" },
+  { "name": "🍅 토마토", "supplier": "적토마 농장", "price": 400, "kcal": 20, "role": "veggie" },
+  { "name": "🥬 양상추", "supplier": "참한 농부", "price": 300, "kcal": 10, "role": "veggie" },
+  { "name": "🍞 윗빵", "supplier": "베를린 바게트", "price": 500, "kcal": 120, "role": "topBun" }
+]
